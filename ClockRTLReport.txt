@@ -1,0 +1,58 @@
+ClockRTLRepair report - 12/26/2026 01:44:09
+Computer: DESKTOP-EHJ0HA4   User: Emtiaz
+Windows: Microsoft Windows 10 Home 10.0.19045
+
+=== Current registry values ===
+LocaleName = en-US
+Locale = 00000409
+sLanguage = ENU
+sShortTime = h:mm tt
+sTimeFormat = h:mm:ss tt
+sShortDate = M/d/yyyy
+sLongDate = dddd, MMMM d, yyyy
+sNativeDigits = 0123456789
+NumShape = 1
+iTime = 0
+iTimePrefix = 0
+s1159 = AM
+s2359 = PM
+
+=== PowerShell culture ===
+
+
+Name           : en-US
+DisplayName    : English (United States)
+DateTimeFormat : System.Globalization.DateTimeFormatInfo
+NumberFormat   : System.Globalization.NumberFormatInfo
+
+
+Name        : en-US
+DisplayName : English (United States)
+
+
+Name        : en-US
+DisplayName : English (United States)
+
+
+LanguageTag     : ar-SA
+EnglishName     : Arabic
+LocalizedName   : Arabic (Saudi Arabia)
+InputMethodTips : {0401:00000401}
+
+LanguageTag     : en-US
+EnglishName     : English
+LocalizedName   : English (United States)
+InputMethodTips : {0409:00000409}
+
+=== UI language registry hints ===
+
+
+PreferredUILanguages         : {ar-SA}
+PreviousPreferredUILanguages : {ar-SA}
+
+
+Languages : {ar-SA, en-US}
+
+DIAGNOSIS ONLY: no settings were changed.
+Backup: C:\Users\Emtiaz\Desktop\ClockRTLRepair_20261226_014409\International.reg
+Report: C:\Users\Emtiaz\Desktop\ClockRTLRepair_20261226_014409\ClockRTLReport.txt
