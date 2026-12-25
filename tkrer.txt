@@ -1,0 +1,537 @@
+================= WINDOWS =================
+
+Microsoft Windows [Version 10.0.19045.6466]
+
+================= INTERNATIONAL REGISTRY =================
+
+HKEY_CURRENT_USER\Control Panel\International
+    Locale    REG_SZ    00000409
+    LocaleName    REG_SZ    en-US
+    s1159    REG_SZ    AM
+    s2359    REG_SZ    PM
+    sCurrency    REG_SZ    $
+    sDate    REG_SZ    /
+    sDecimal    REG_SZ    .
+    sGrouping    REG_SZ    3;0
+    sLanguage    REG_SZ    ENU
+    sList    REG_SZ    ,
+    sLongDate    REG_SZ    dddd, MMMM d, yyyy
+    sMonDecimalSep    REG_SZ    .
+    sMonGrouping    REG_SZ    3;0
+    sMonThousandSep    REG_SZ    ,
+    sNativeDigits    REG_SZ    0123456789
+    sNegativeSign    REG_SZ    -
+    sPositiveSign    REG_SZ    
+    sShortDate    REG_SZ    M/d/yyyy
+    sThousand    REG_SZ    ,
+    sTime    REG_SZ    :
+    sTimeFormat    REG_SZ    h:mm:ss tt
+    sShortTime    REG_SZ    h:mm tt
+    sYearMonth    REG_SZ    MMMM yyyy
+    iCalendarType    REG_SZ    1
+    iCountry    REG_SZ    1
+    iCurrDigits    REG_SZ    2
+    iCurrency    REG_SZ    0
+    iDate    REG_SZ    0
+    iDigits    REG_SZ    2
+    NumShape    REG_SZ    1
+    iFirstDayOfWeek    REG_SZ    6
+    iFirstWeekOfYear    REG_SZ    0
+    iLZero    REG_SZ    1
+    iMeasure    REG_SZ    1
+    iNegCurr    REG_SZ    0
+    iNegNumber    REG_SZ    1
+    iPaperSize    REG_SZ    1
+    iTime    REG_SZ    0
+    iTimePrefix    REG_SZ    0
+    iTLZero    REG_SZ    0
+
+HKEY_CURRENT_USER\Control Panel\International\Geo
+HKEY_CURRENT_USER\Control Panel\International\LanguageComponentsAvailable
+HKEY_CURRENT_USER\Control Panel\International\User Profile
+HKEY_CURRENT_USER\Control Panel\International\User Profile System Backup
+HKEY_CURRENT_USER\Control Panel\International\??????
+
+================= USER PROFILE LANGUAGES =================
+
+HKEY_CURRENT_USER\Control Panel\International\User Profile
+    Languages    REG_MULTI_SZ    ar-SA\0en-US
+    ShowAutoCorrection    REG_DWORD    0x1
+    ShowTextPrediction    REG_DWORD    0x1
+    ShowCasing    REG_DWORD    0x1
+    ShowShiftLock    REG_DWORD    0x1
+
+HKEY_CURRENT_USER\Control Panel\International\User Profile\ar-SA
+HKEY_CURRENT_USER\Control Panel\International\User Profile\en-US
+
+================= DESKTOP =================
+
+HKEY_CURRENT_USER\Control Panel\Desktop
+    ActiveWndTrackTimeout    REG_DWORD    0x0
+    BlockSendInputResets    REG_SZ    0
+    CaretTimeout    REG_DWORD    0x1388
+    CaretWidth    REG_DWORD    0x1
+    ClickLockTime    REG_DWORD    0x4b0
+    CoolSwitchColumns    REG_SZ    7
+    CoolSwitchRows    REG_SZ    3
+    CursorBlinkRate    REG_SZ    530
+    DockMoving    REG_SZ    1
+    DragFromMaximize    REG_SZ    1
+    DragFullWindows    REG_SZ    1
+    DragHeight    REG_SZ    4
+    DragWidth    REG_SZ    4
+    FocusBorderHeight    REG_DWORD    0x1
+    FocusBorderWidth    REG_DWORD    0x1
+    FontSmoothing    REG_SZ    2
+    FontSmoothingGamma    REG_DWORD    0x0
+    FontSmoothingOrientation    REG_DWORD    0x1
+    FontSmoothingType    REG_DWORD    0x2
+    ForegroundFlashCount    REG_DWORD    0x7
+    ForegroundLockTimeout    REG_DWORD    0x30d40
+    LeftOverlapChars    REG_SZ    3
+    MenuShowDelay    REG_SZ    0
+    MouseWheelRouting    REG_DWORD    0x2
+    PaintDesktopVersion    REG_DWORD    0x0
+    RightOverlapChars    REG_SZ    3
+    ScreenSaveActive    REG_SZ    1
+    SnapSizing    REG_SZ    1
+    TileWallpaper    REG_SZ    0
+    WallPaper    REG_SZ    C:\Users\Emtiaz\Downloads\AyuGram Desktop\file_00000000e6d8921094f647b00dc89bae.png
+    WallpaperOriginX    REG_DWORD    0x0
+    WallpaperOriginY    REG_DWORD    0x0
+    WallpaperStyle    REG_SZ    10
+    WheelScrollChars    REG_SZ    3
+    WheelScrollLines    REG_SZ    3
+    WindowArrangementActive    REG_SZ    1
+    Win8DpiScaling    REG_DWORD    0x0
+    DpiScalingVer    REG_DWORD    0x1000
+    UserPreferencesMask    REG_BINARY    9E1E078012000000
+    MaxVirtualDesktopDimension    REG_DWORD    0x780
+    MaxMonitorDimension    REG_DWORD    0x780
+    TranscodedImageCount    REG_DWORD    0x1
+    LastUpdated    REG_DWORD    0xffffffff
+    TranscodedImageCache    REG_BINARY    7AC30100B2DB37007B070000350300002D3244508994DD0143003A005C00550073006500720073005C0045006D007400690061007A005C0044006F0077006E006C006F006100640073005C004100790075004700720061006D0020004400650073006B0074006F0070005C00660069006C0065005F00300030003000300030003000300030006500360064003800390032003100300039003400660036003400370062003000300064006300380039006200610065002E0070006E00670000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    Pattern Upgrade    REG_SZ    TRUE
+    PreviousPreferredUILanguages    REG_MULTI_SZ    ar-SA
+    PreferredUILanguages    REG_MULTI_SZ    ar-SA
+    AutoEndTasks    REG_SZ    1
+    WaitToKillAppTimeout    REG_SZ    2000
+
+HKEY_CURRENT_USER\Control Panel\Desktop\Colors
+HKEY_CURRENT_USER\Control Panel\Desktop\LanguageConfiguration
+HKEY_CURRENT_USER\Control Panel\Desktop\PerMonitorSettings
+HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics
+HKEY_CURRENT_USER\Control Panel\Desktop\MuiCached
+
+================= EXPLORER TASKBAR =================
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+    Start_SearchFiles    REG_DWORD    0x2
+    ServerAdminUI    REG_DWORD    0x0
+    Hidden    REG_DWORD    0x1
+    ShowCompColor    REG_DWORD    0x1
+    HideFileExt    REG_DWORD    0x0
+    DontPrettyPath    REG_DWORD    0x0
+    ShowInfoTip    REG_DWORD    0x1
+    HideIcons    REG_DWORD    0x0
+    MapNetDrvBtn    REG_DWORD    0x0
+    WebView    REG_DWORD    0x1
+    Filter    REG_DWORD    0x0
+    ShowSuperHidden    REG_DWORD    0x0
+    SeparateProcess    REG_DWORD    0x0
+    AutoCheckSelect    REG_DWORD    0x0
+    IconsOnly    REG_DWORD    0x0
+    ShowTypeOverlay    REG_DWORD    0x1
+    ShowStatusBar    REG_DWORD    0x1
+    StoreAppsOnTaskbar    REG_DWORD    0x1
+    ListviewAlphaSelect    REG_DWORD    0x1
+    ListviewShadow    REG_DWORD    0x1
+    TaskbarAnimations    REG_DWORD    0x1
+    ShowCortanaButton    REG_DWORD    0x0
+    ReindexedProfile    REG_DWORD    0x1
+    StorePinningExperimentResult    REG_DWORD    0x1
+    StartMenuInit    REG_DWORD    0xd
+    TaskbarStateLastRun    REG_BINARY    43172B6B00000000
+    OnboardUnpinCortana    REG_DWORD    0x1
+    ShowTaskViewButton    REG_DWORD    0x1
+    TaskbarSizeMove    REG_DWORD    0x0
+    DontUsePowerShellOnWinX    REG_DWORD    0x0
+    TaskbarBadges    REG_DWORD    0x1
+    TaskbarGlomLevel    REG_DWORD    0x0
+
+
+================= SYSTEM LOCALE =================
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Nls\Locale
+    00000401    REG_SZ    d
+    00000402    REG_SZ    5
+    00000403    REG_SZ    1
+    00000404    REG_SZ    9
+    00000405    REG_SZ    2
+    00000406    REG_SZ    1
+    00000407    REG_SZ    1
+    00000408    REG_SZ    4
+    00000409    REG_SZ    1
+    0000040a    REG_SZ    1
+    0000040b    REG_SZ    1
+    0000040c    REG_SZ    1
+    0000040d    REG_SZ    c
+    0000040e    REG_SZ    2
+    0000040f    REG_SZ    1
+    00000410    REG_SZ    1
+    00000411    REG_SZ    7
+    00000412    REG_SZ    8
+    00000413    REG_SZ    1
+    00000414    REG_SZ    1
+    00000415    REG_SZ    2
+    00000416    REG_SZ    1
+    00000417    REG_SZ    1
+    00000418    REG_SZ    2
+    00000419    REG_SZ    5
+    0000041a    REG_SZ    2
+    0000041b    REG_SZ    2
+    0000041c    REG_SZ    2
+    0000041d    REG_SZ    1
+    0000041e    REG_SZ    b
+    0000041f    REG_SZ    6
+    00000420    REG_SZ    d
+    00000421    REG_SZ    1
+    00000422    REG_SZ    5
+    00000423    REG_SZ    5
+    00000424    REG_SZ    2
+    00000425    REG_SZ    3
+    00000426    REG_SZ    3
+    00000427    REG_SZ    3
+    00000428    REG_SZ    5
+    00000429    REG_SZ    d
+    0000042a    REG_SZ    e
+    0000042b    REG_SZ    11
+    0000042c    REG_SZ    2
+    0000042d    REG_SZ    1
+    0000042e    REG_SZ    1
+    0000042f    REG_SZ    5
+    00000430    REG_SZ    1
+    00000431    REG_SZ    1
+    00000432    REG_SZ    1
+    00000433    REG_SZ    1
+    00000434    REG_SZ    1
+    00000435    REG_SZ    1
+    00000436    REG_SZ    1
+    00000437    REG_SZ    10
+    00000438    REG_SZ    1
+    00000439    REG_SZ    f
+    0000043a    REG_SZ    1
+    0000043b    REG_SZ    1
+    0000043d    REG_SZ    1
+    0000043e    REG_SZ    1
+    0000043f    REG_SZ    5
+    00000440    REG_SZ    5
+    00000441    REG_SZ    1
+    00000442    REG_SZ    2
+    00000443    REG_SZ    2
+    00000444    REG_SZ    5
+    00000445    REG_SZ    f
+    00000446    REG_SZ    f
+    00000447    REG_SZ    f
+    00000448    REG_SZ    f
+    00000449    REG_SZ    f
+    0000044a    REG_SZ    f
+    0000044b    REG_SZ    f
+    0000044c    REG_SZ    f
+    0000044d    REG_SZ    f
+    0000044e    REG_SZ    f
+    0000044f    REG_SZ    f
+    00000450    REG_SZ    5
+    00000451    REG_SZ    f
+    00000452    REG_SZ    1
+    00000453    REG_SZ    f
+    00000454    REG_SZ    f
+    00000455    REG_SZ    1
+    00000456    REG_SZ    1
+    00000457    REG_SZ    f
+    00000458    REG_SZ    1
+    00000459    REG_SZ    f
+    0000045a    REG_SZ    d
+    0000045b    REG_SZ    f
+    0000045c    REG_SZ    1
+    0000045d    REG_SZ    1
+    0000045e    REG_SZ    1
+    0000045f    REG_SZ    d
+    00000461    REG_SZ    f
+    00000462    REG_SZ    1
+    00000463    REG_SZ    d
+    00000464    REG_SZ    1
+    00000465    REG_SZ    d
+    00000466    REG_SZ    1
+    00000467    REG_SZ    1
+    00000468    REG_SZ    1
+    00000469    REG_SZ    1
+    0000046a    REG_SZ    1
+    0000046b    REG_SZ    1
+    0000046c    REG_SZ    1
+    0000046d    REG_SZ    5
+    0000046e    REG_SZ    1
+    0000046f    REG_SZ    1
+    00000470    REG_SZ    1
+    00000471    REG_SZ    1
+    00000472    REG_SZ    1
+    00000473    REG_SZ    1
+    00000474    REG_SZ    1
+    00000475    REG_SZ    1
+    00000476    REG_SZ    1
+    00000477    REG_SZ    1
+    00000478    REG_SZ    9
+    00000479    REG_SZ    1
+    0000047a    REG_SZ    1
+    0000047c    REG_SZ    1
+    0000047e    REG_SZ    1
+    00000480    REG_SZ    d
+    00000481    REG_SZ    1
+    00000482    REG_SZ    1
+    00000483    REG_SZ    1
+    00000484    REG_SZ    1
+    00000485    REG_SZ    5
+    00000486    REG_SZ    1
+    00000487    REG_SZ    1
+    00000488    REG_SZ    1
+    0000048c    REG_SZ    d
+    00000491    REG_SZ    1
+    00000492    REG_SZ    d
+    00000801    REG_SZ    d
+    00000803    REG_SZ    1
+    00000804    REG_SZ    a
+    00000807    REG_SZ    1
+    00000809    REG_SZ    1
+    0000080a    REG_SZ    1
+    0000080c    REG_SZ    1
+    00000810    REG_SZ    1
+    00000813    REG_SZ    1
+    00000814    REG_SZ    1
+    00000816    REG_SZ    1
+    00000818    REG_SZ    1
+    00000819    REG_SZ    1
+    0000081a    REG_SZ    2
+    0000081d    REG_SZ    1
+    00000820    REG_SZ    1
+    0000082c    REG_SZ    5
+    0000082e    REG_SZ    1
+    00000832    REG_SZ    1
+    0000083b    REG_SZ    1
+    0000083c    REG_SZ    1
+    0000083e    REG_SZ    1
+    00000843    REG_SZ    5
+    00000845    REG_SZ    f
+    00000846    REG_SZ    d
+    00000849    REG_SZ    f
+    00000850    REG_SZ    f
+    00000859    REG_SZ    d
+    0000085d    REG_SZ    1
+    0000085f    REG_SZ    1
+    00000860    REG_SZ    f
+    00000861    REG_SZ    1
+    00000867    REG_SZ    1
+    0000086b    REG_SZ    1
+    00000873    REG_SZ    1
+    00000c01    REG_SZ    d
+    00000c04    REG_SZ    9
+    00000c07    REG_SZ    1
+    00000c09    REG_SZ    1
+    00000c0a    REG_SZ    1
+    00000c0c    REG_SZ    1
+    00000c1a    REG_SZ    5
+    00000c3b    REG_SZ    1
+    00000c50    REG_SZ    f
+    00000c51    REG_SZ    1
+    00000c6b    REG_SZ    1
+    00001000    REG_SZ    1
+    00001001    REG_SZ    d
+    00001004    REG_SZ    a
+    00001007    REG_SZ    1
+    00001009    REG_SZ    1
+    0000100a    REG_SZ    1
+    0000100c    REG_SZ    1
+    0000101a    REG_SZ    2
+    0000103b    REG_SZ    1
+    0000105f    REG_SZ    1
+    00001401    REG_SZ    d
+    00001404    REG_SZ    9
+    00001407    REG_SZ    1
+    00001409    REG_SZ    1
+    0000140a    REG_SZ    1
+    0000140c    REG_SZ    1
+    0000141a    REG_SZ    2
+    0000143b    REG_SZ    1
+    00001801    REG_SZ    d
+    00001809    REG_SZ    1
+    0000180a    REG_SZ    1
+    0000180c    REG_SZ    1
+    0000181a    REG_SZ    2
+    0000183b    REG_SZ    1
+    00001c01    REG_SZ    d
+    00001c09    REG_SZ    1
+    00001c0a    REG_SZ    1
+    00001c0c    REG_SZ    1
+    00001c1a    REG_SZ    5
+    00001c3b    REG_SZ    1
+    00002001    REG_SZ    d
+    00002009    REG_SZ    1
+    0000200a    REG_SZ    1
+    0000200c    REG_SZ    1
+    0000201a    REG_SZ    5
+    0000203b    REG_SZ    1
+    00002401    REG_SZ    d
+    00002409    REG_SZ    1
+    0000240a    REG_SZ    1
+    0000240c    REG_SZ    1
+    0000241a    REG_SZ    2
+    0000243b    REG_SZ    1
+    00002801    REG_SZ    d
+    00002809    REG_SZ    1
+    0000280a    REG_SZ    1
+    0000280c    REG_SZ    1
+    0000281a    REG_SZ    5
+    00002c01    REG_SZ    d
+    00002c09    REG_SZ    1
+    00002c0a    REG_SZ    1
+    00002c0c    REG_SZ    1
+    00002c1a    REG_SZ    2
+    00003001    REG_SZ    d
+    00003009    REG_SZ    1
+    0000300a    REG_SZ    1
+    0000300c    REG_SZ    1
+    0000301a    REG_SZ    5
+    00003401    REG_SZ    d
+    00003409    REG_SZ    1
+    0000340a    REG_SZ    1
+    0000340c    REG_SZ    1
+    00003801    REG_SZ    d
+    00003809    REG_SZ    1
+    0000380a    REG_SZ    1
+    0000380c    REG_SZ    1
+    00003c01    REG_SZ    d
+    00003c09    REG_SZ    1
+    00003c0a    REG_SZ    1
+    00003c0c    REG_SZ    1
+    00004001    REG_SZ    d
+    00004009    REG_SZ    1
+    0000400a    REG_SZ    1
+    00004409    REG_SZ    1
+    0000440a    REG_SZ    1
+    00004809    REG_SZ    1
+    0000480a    REG_SZ    1
+    00004c09    REG_SZ    1
+    00004c0a    REG_SZ    1
+    0000500a    REG_SZ    1
+    0000540a    REG_SZ    1
+    0000580a    REG_SZ    1
+    00005c0a    REG_SZ    1
+    (Default)    REG_SZ    00000409
+    (Default)    REG_SZ    00000409
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Nls\Locale\Alternate Sorts
+
+================= POWERSHELL CULTURE =================
+Get-Culture
+
+
+Parent                         : en
+LCID                           : 1033
+KeyboardLayoutId               : 1033
+Name                           : en-US
+IetfLanguageTag                : en-US
+DisplayName                    : English (United States)
+NativeName                     : English (United States)
+EnglishName                    : English (United States)
+TwoLetterISOLanguageName       : en
+ThreeLetterISOLanguageName     : eng
+ThreeLetterWindowsLanguageName : ENU
+CompareInfo                    : CompareInfo - en-US
+TextInfo                       : TextInfo - en-US
+IsNeutralCulture               : False
+CultureTypes                   : SpecificCultures, InstalledWin32Cultures, FrameworkCultures
+NumberFormat                   : System.Globalization.NumberFormatInfo
+DateTimeFormat                 : System.Globalization.DateTimeFormatInfo
+Calendar                       : System.Globalization.GregorianCalendar
+OptionalCalendars              : {System.Globalization.GregorianCalendar, System.Globalization.GregorianCalendar}
+UseUserOverride                : True
+IsReadOnly                     : False
+
+
+
+Get-UICulture
+
+
+Parent                         : en
+LCID                           : 1033
+KeyboardLayoutId               : 1033
+Name                           : en-US
+IetfLanguageTag                : en-US
+DisplayName                    : English (United States)
+NativeName                     : English (United States)
+EnglishName                    : English (United States)
+TwoLetterISOLanguageName       : en
+ThreeLetterISOLanguageName     : eng
+ThreeLetterWindowsLanguageName : ENU
+CompareInfo                    : CompareInfo - en-US
+TextInfo                       : TextInfo - en-US
+IsNeutralCulture               : False
+CultureTypes                   : SpecificCultures, InstalledWin32Cultures, FrameworkCultures
+NumberFormat                   : System.Globalization.NumberFormatInfo
+DateTimeFormat                 : System.Globalization.DateTimeFormatInfo
+Calendar                       : System.Globalization.GregorianCalendar
+OptionalCalendars              : {System.Globalization.GregorianCalendar, System.Globalization.GregorianCalendar}
+UseUserOverride                : True
+IsReadOnly                     : False
+
+
+
+Get-WinSystemLocale
+
+
+Parent                         : en
+LCID                           : 1033
+KeyboardLayoutId               : 1033
+Name                           : en-US
+IetfLanguageTag                : en-US
+DisplayName                    : English (United States)
+NativeName                     : English (United States)
+EnglishName                    : English (United States)
+TwoLetterISOLanguageName       : en
+ThreeLetterISOLanguageName     : eng
+ThreeLetterWindowsLanguageName : ENU
+CompareInfo                    : CompareInfo - en-US
+TextInfo                       : TextInfo - en-US
+IsNeutralCulture               : False
+CultureTypes                   : SpecificCultures, InstalledWin32Cultures, FrameworkCultures
+NumberFormat                   : System.Globalization.NumberFormatInfo
+DateTimeFormat                 : System.Globalization.DateTimeFormatInfo
+Calendar                       : System.Globalization.GregorianCalendar
+OptionalCalendars              : {System.Globalization.GregorianCalendar, System.Globalization.GregorianCalendar}
+UseUserOverride                : True
+IsReadOnly                     : False
+
+
+
+Get-WinUserLanguageList
+
+
+LanguageTag     : ar-SA
+Autonym         : ??????? (??????? ??????? ????????)?
+EnglishName     : Arabic
+LocalizedName   : Arabic (Saudi Arabia)
+ScriptName      : Arabic
+InputMethodTips : {0401:00000401}
+Spellchecking   : True
+Handwriting     : False
+
+LanguageTag     : en-US
+Autonym         : English (United States)
+EnglishName     : English
+LocalizedName   : English (United States)
+ScriptName      : Latin
+InputMethodTips : {0409:00000409}
+Spellchecking   : True
+Handwriting     : False
+
+
+
