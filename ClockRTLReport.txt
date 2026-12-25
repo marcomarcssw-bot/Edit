@@ -1,4 +1,4 @@
-ClockRTLRepair report - 12/26/2026 01:44:09
+ClockRTLRepair report - 12/26/2026 01:48:32
 Computer: DESKTOP-EHJ0HA4   User: Emtiaz
 Windows: Microsoft Windows 10 Home 10.0.19045
 
@@ -54,5 +54,5 @@ PreviousPreferredUILanguages : {ar-SA}
 Languages : {ar-SA, en-US}
 
 DIAGNOSIS ONLY: no settings were changed.
-Backup: C:\Users\Emtiaz\Desktop\ClockRTLRepair_20261226_014409\International.reg
-Report: C:\Users\Emtiaz\Desktop\ClockRTLRepair_20261226_014409\ClockRTLReport.txt
+Backup: C:\Users\Emtiaz\Desktop\ClockRTLRepair_20261226_014832\International.reg
+Report: C:\Users\Emtiaz\Desktop\ClockRTLRepair_20261226_014832\ClockRTLReport.txt
